@@ -14,7 +14,7 @@ kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/st
 k get services -n argocd
 
 # Forward ports
-kubectl port-forward service/argocd-server -n argocd 8080:443
+kubectl port-forward service/argocd-server -n argocd 9090:443
 ```
 
 ### Getting Credentials
@@ -30,10 +30,10 @@ kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath="{.data.pas
 brew install argocd
 
 # Forward ports
-kubectl port-forward svc/argocd-server -n argocd 8080:443
+kubectl port-forward svc/argocd-server -n argocd 9090:443
 
 # Login
-argocd login 127.0.0.1:8080
+argocd login 127.0.0.1:9090
 ```
 
 ### Creating an Application
